@@ -26,7 +26,6 @@ class RouteHelper
         $urlStart = $clientRoute ? "/$clientSlug/{clientId}/" : '/';
 
         Route::get($urlStart.$urlFragment.'/select-ids', [$controller, 'selectIds'])->name($urlFragment.'.selectIds');
-        Route::get($urlStart.$urlFragment.'/suggest-list', [$controller, 'suggestlist'])->name($urlFragment.'.suggestlist');
         Route::get($urlStart.$urlFragment.'/download', [$controller, 'download'])->name($urlFragment.'.download');
         Route::get($urlStart.$urlFragment, [$controller, 'index'])->name($urlFragment.'.index');
         Route::post($urlStart.$urlFragment, [$controller, 'store'])->name($urlFragment.'.store');

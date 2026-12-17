@@ -58,10 +58,5 @@ trait ApiMethodsHelper {
     {
         return $this->destroyMethod($request, $id);
     }
-
-    public function suggestlist()
-    {
-        return $this->suggestlist();
-    }
 }
 ?>

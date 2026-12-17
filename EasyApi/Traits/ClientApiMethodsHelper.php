@@ -48,10 +48,5 @@ trait ClientApiMethodsHelper {
     {
         return $this->destroyMethod($request, $id, $clientId);
     }
-
-    public function suggestlist($clientId)
-    {
-        return $this->suggestlist($clientId);
-    }
 }
 ?>
